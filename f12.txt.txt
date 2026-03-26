@@ -1,0 +1,20 @@
+Hello, this is a sample text file.
+
+This file is created for practice purposes.
+You can store any type of data in a .txt file.
+
+Text files are simple and easy to use.
+They do not support formatting like bold or colors.
+
+You can use Notepad or any text editor to open this file.
+
+This is line number 1.
+This is line number 2.
+This is line number 3.
+This is line number 4.
+This is line number 5.
+
+Learning never stops.
+Practice daily to improve your skills.
+
+Thank you!

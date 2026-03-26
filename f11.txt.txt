@@ -1,0 +1,16 @@
+Employee Information Record
+
+Employee ID: 101
+Employee Name: Alok Kumar
+Department: IT
+Designation: Data Engineer
+Location: Bhubaneswar
+
+This document contains basic employee details.
+All information is confidential.
+
+Please update the records regularly.
+Maintain proper data accuracy.
+
+Authorized Signature: __________
+Date: __________
